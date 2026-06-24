@@ -1,0 +1,54 @@
+# Ignore git files
+.git
+.gitignore
+.gitattributes
+
+# Ignore documentation
+*.md
+docs/
+postman/
+
+# Ignore IDE files
+.idea/
+.vscode/
+.metals/
+.bloop/
+*.swp
+*.swo
+*~
+
+# Ignore SBT build artifacts
+target/
+project/target/
+project/project/
+
+# Ignore test files
+src/test/
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore temporary files
+tmp/
+temp/
+*.tmp
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore shell scripts (not needed in image)
+scripts/
+*.sh
+
+# Ignore database files
+*.db
+*.sqlite
+
+# Ignore environment files (secrets)
+.env
+.env.local
+*.pem
+*.key
+

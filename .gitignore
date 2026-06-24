@@ -1,0 +1,10 @@
+target/
+project/target/
+.bsp/
+.idea/
+*.class
+*.log
+*.jar
+.DS_Store
+openapi.yaml
+
